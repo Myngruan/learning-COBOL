@@ -1,0 +1,2169 @@
+{
+  "repository_url": "https://github.com/Myngruan/learning-COBOL.git",
+  "repository_path": "/project/repositorios/learning-COBOL",
+  "output_path": "/project/repositorios/learning-COBOL",
+  "status": "parcial",
+  "started_at": "2026-03-05T16:39:36.232679",
+  "finished_at": "2026-03-05T16:49:13.400135",
+  "duration_seconds": 577.167456,
+  "total_files_scanned": 42,
+  "total_files_converted": 41,
+  "aggregated_metrics": {
+    "total_lines_cobol": 2991,
+    "total_lines_java": 0,
+    "total_paragraphs": 86,
+    "paragraphs_converted": 86,
+    "total_variables": 375,
+    "variables_converted": 375,
+    "total_commands": 0,
+    "commands_supported": 2168,
+    "commands_unsupported": 122,
+    "conversion_rate_percent": 94.67,
+    "todos_generated": 133,
+    "copybooks_found": 0,
+    "copybooks_missing": 0,
+    "external_calls": 0,
+    "file_operations": 0
+  },
+  "file_reports": [
+    {
+      "cobol_file": "/project/repositorios/learning-COBOL/cob/PROGCOB01.cob",
+      "java_files": [
+        "Progcob01.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 16.173,
+      "metrics": {
+        "total_lines_cobol": 13,
+        "total_lines_java": 0,
+        "total_paragraphs": 0,
+        "paragraphs_converted": 0,
+        "total_variables": 0,
+        "variables_converted": 0,
+        "total_commands": 0,
+        "commands_supported": 15,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "/project/repositorios/learning-COBOL/cob/PROGCOBHELLOCOBOL.cob",
+      "java_files": [
+        "YourProgramName.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 19.826,
+      "metrics": {
+        "total_lines_cobol": 16,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 0,
+        "variables_converted": 0,
+        "total_commands": 0,
+        "commands_supported": 19,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "/project/repositorios/learning-COBOL/cob/BOOK.cob",
+      "java_files": [
+        "Unknown.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 25.332,
+      "metrics": {
+        "total_lines_cobol": 3,
+        "total_lines_java": 0,
+        "total_paragraphs": 0,
+        "paragraphs_converted": 0,
+        "total_variables": 0,
+        "variables_converted": 0,
+        "total_commands": 0,
+        "commands_supported": 35,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "/project/repositorios/learning-COBOL/cob/CLIENTES.cbl",
+      "java_files": [
+        "Clientes.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 32.022,
+      "metrics": {
+        "total_lines_cobol": 34,
+        "total_lines_java": 0,
+        "total_paragraphs": 0,
+        "paragraphs_converted": 0,
+        "total_variables": 2,
+        "variables_converted": 2,
+        "total_commands": 0,
+        "commands_supported": 28,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "/project/repositorios/learning-COBOL/cob/PROGCOB03.cob",
+      "java_files": [
+        "Progcob03.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 17.416,
+      "metrics": {
+        "total_lines_cobol": 20,
+        "total_lines_java": 0,
+        "total_paragraphs": 0,
+        "paragraphs_converted": 0,
+        "total_variables": 1,
+        "variables_converted": 1,
+        "total_commands": 0,
+        "commands_supported": 26,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "/project/repositorios/learning-COBOL/cob/PROGCOB12.cob",
+      "java_files": [
+        "Progcob12.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 34.147,
+      "metrics": {
+        "total_lines_cobol": 45,
+        "total_lines_java": 0,
+        "total_paragraphs": 2,
+        "paragraphs_converted": 2,
+        "total_variables": 3,
+        "variables_converted": 3,
+        "total_commands": 0,
+        "commands_supported": 37,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "/project/repositorios/learning-COBOL/cob/PROGCOB11.cbl",
+      "java_files": [
+        "Progcob11.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 37.668,
+      "metrics": {
+        "total_lines_cobol": 34,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 3,
+        "variables_converted": 3,
+        "total_commands": 0,
+        "commands_supported": 45,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "/project/repositorios/learning-COBOL/cob/PROGCOB10.cbl",
+      "java_files": [
+        "Progcob10.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 38.457,
+      "metrics": {
+        "total_lines_cobol": 36,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 4,
+        "variables_converted": 4,
+        "total_commands": 0,
+        "commands_supported": 49,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "/project/repositorios/learning-COBOL/cob/PROGCOBTEMPODECASAESTRUTURADO.cbl",
+      "java_files": [
+        "Progcobtempodecasaestruturado.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 39.332,
+      "metrics": {
+        "total_lines_cobol": 58,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 6,
+        "variables_converted": 6,
+        "total_commands": 0,
+        "commands_supported": 75,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "/project/repositorios/learning-COBOL/cob/PROGCOB06.cbl",
+      "java_files": [
+        "Progcob06.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 40.552,
+      "metrics": {
+        "total_lines_cobol": 32,
+        "total_lines_java": 0,
+        "total_paragraphs": 0,
+        "paragraphs_converted": 0,
+        "total_variables": 4,
+        "variables_converted": 4,
+        "total_commands": 0,
+        "commands_supported": 50,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "/project/repositorios/learning-COBOL/cob/PROGCOB13.cob",
+      "java_files": [
+        "Progcob13.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 19.876,
+      "metrics": {
+        "total_lines_cobol": 41,
+        "total_lines_java": 0,
+        "total_paragraphs": 2,
+        "paragraphs_converted": 2,
+        "total_variables": 3,
+        "variables_converted": 3,
+        "total_commands": 0,
+        "commands_supported": 40,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "/project/repositorios/learning-COBOL/cob/PROGCOBAUMENTOSALARIAL.cob",
+      "java_files": [
+        "Progcobaumentosalarial.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 45.817,
+      "metrics": {
+        "total_lines_cobol": 44,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 6,
+        "variables_converted": 6,
+        "total_commands": 0,
+        "commands_supported": 81,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "/project/repositorios/learning-COBOL/cob/PROGCOB05.cob",
+      "java_files": [
+        "Progcob05.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 48.761,
+      "metrics": {
+        "total_lines_cobol": 47,
+        "total_lines_java": 0,
+        "total_paragraphs": 0,
+        "paragraphs_converted": 0,
+        "total_variables": 4,
+        "variables_converted": 4,
+        "total_commands": 0,
+        "commands_supported": 68,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "/project/repositorios/learning-COBOL/cob/MENU02.cbl",
+      "java_files": [
+        "Menu02.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 48.768,
+      "metrics": {
+        "total_lines_cobol": 45,
+        "total_lines_java": 0,
+        "total_paragraphs": 0,
+        "paragraphs_converted": 0,
+        "total_variables": 4,
+        "variables_converted": 4,
+        "total_commands": 0,
+        "commands_supported": 65,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "/project/repositorios/learning-COBOL/cob/PROGCOB04.cob",
+      "java_files": [
+        "Progcob04.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 49.788,
+      "metrics": {
+        "total_lines_cobol": 32,
+        "total_lines_java": 0,
+        "total_paragraphs": 0,
+        "paragraphs_converted": 0,
+        "total_variables": 3,
+        "variables_converted": 3,
+        "total_commands": 0,
+        "commands_supported": 62,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "/project/repositorios/learning-COBOL/cob/PROGCOB08.cbl",
+      "java_files": [
+        "Progcob08.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 49.831,
+      "metrics": {
+        "total_lines_cobol": 35,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 3,
+        "variables_converted": 3,
+        "total_commands": 0,
+        "commands_supported": 50,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "/project/repositorios/learning-COBOL/cob/PROGCOB15.cob",
+      "java_files": [
+        "Progcob15.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 55.812,
+      "metrics": {
+        "total_lines_cobol": 41,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 3,
+        "variables_converted": 3,
+        "total_commands": 0,
+        "commands_supported": 46,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "/project/repositorios/learning-COBOL/cob/ABERTURAARQUIVOS.cbl",
+      "java_files": [
+        "Aberturaarquivos.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 57.956,
+      "metrics": {
+        "total_lines_cobol": 99,
+        "total_lines_java": 0,
+        "total_paragraphs": 2,
+        "paragraphs_converted": 2,
+        "total_variables": 6,
+        "variables_converted": 6,
+        "total_commands": 0,
+        "commands_supported": 148,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "/project/repositorios/learning-COBOL/cob/SUBMENU.cbl",
+      "java_files": [
+        "Submenu.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 67.453,
+      "metrics": {
+        "total_lines_cobol": 75,
+        "total_lines_java": 0,
+        "total_paragraphs": 4,
+        "paragraphs_converted": 4,
+        "total_variables": 6,
+        "variables_converted": 6,
+        "total_commands": 0,
+        "commands_supported": 104,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "/project/repositorios/learning-COBOL/cob/PROGCOB09.cob",
+      "java_files": [
+        "Progcob09.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 32.855,
+      "metrics": {
+        "total_lines_cobol": 46,
+        "total_lines_java": 0,
+        "total_paragraphs": 2,
+        "paragraphs_converted": 2,
+        "total_variables": 4,
+        "variables_converted": 4,
+        "total_commands": 0,
+        "commands_supported": 54,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "/project/repositorios/learning-COBOL/cob/PROGCOB14.cob",
+      "java_files": [
+        "Progcob14.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 41.838,
+      "metrics": {
+        "total_lines_cobol": 41,
+        "total_lines_java": 0,
+        "total_paragraphs": 2,
+        "paragraphs_converted": 2,
+        "total_variables": 3,
+        "variables_converted": 3,
+        "total_commands": 0,
+        "commands_supported": 48,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "/project/repositorios/learning-COBOL/cob/PROGCOB02.cob",
+      "java_files": [
+        "Progcob02.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 30.758,
+      "metrics": {
+        "total_lines_cobol": 16,
+        "total_lines_java": 0,
+        "total_paragraphs": 0,
+        "paragraphs_converted": 0,
+        "total_variables": 1,
+        "variables_converted": 1,
+        "total_commands": 0,
+        "commands_supported": 22,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "/project/repositorios/learning-COBOL/cob/MENU01.cbl",
+      "java_files": [
+        "Menu01.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 38.849,
+      "metrics": {
+        "total_lines_cobol": 34,
+        "total_lines_java": 0,
+        "total_paragraphs": 0,
+        "paragraphs_converted": 0,
+        "total_variables": 2,
+        "variables_converted": 2,
+        "total_commands": 0,
+        "commands_supported": 35,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "/project/repositorios/learning-COBOL/cob/PGM.cbl",
+      "java_files": [
+        "Pgm.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 77.767,
+      "metrics": {
+        "total_lines_cobol": 94,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 16,
+        "variables_converted": 16,
+        "total_commands": 0,
+        "commands_supported": 2,
+        "commands_unsupported": 2,
+        "conversion_rate_percent": 50.0,
+        "todos_generated": 3
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/PGM.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "0300-FINALIZAR",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/PGM.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "STOP 'FIM'",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/PGM.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "/project/repositorios/learning-COBOL/cob/Aprenda Cobol Web/CRIANDOCAMPOSFORMULARIOHTML.cob",
+      "java_files": [
+        "Unknown.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 25.249,
+      "metrics": {
+        "total_lines_cobol": 44,
+        "total_lines_java": 0,
+        "total_paragraphs": 0,
+        "paragraphs_converted": 0,
+        "total_variables": 0,
+        "variables_converted": 0,
+        "total_commands": 0,
+        "commands_supported": 15,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "/project/repositorios/learning-COBOL/cob/PROGCOB17.cob",
+      "java_files": [
+        "Progcob17.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 40.442,
+      "metrics": {
+        "total_lines_cobol": 40,
+        "total_lines_java": 0,
+        "total_paragraphs": 0,
+        "paragraphs_converted": 0,
+        "total_variables": 3,
+        "variables_converted": 3,
+        "total_commands": 0,
+        "commands_supported": 34,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "/project/repositorios/learning-COBOL/cob/PROGCOB07.cbl",
+      "java_files": [
+        "Progcob07.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 43.098,
+      "metrics": {
+        "total_lines_cobol": 32,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 3,
+        "variables_converted": 3,
+        "total_commands": 0,
+        "commands_supported": 47,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "/project/repositorios/learning-COBOL/cob/PROGCOB16.cob",
+      "java_files": [
+        "Progcob16.java"
+      ],
+      "status": "falha",
+      "conversion_time_seconds": 95.532,
+      "metrics": {
+        "total_lines_cobol": 39,
+        "total_lines_java": 0,
+        "total_paragraphs": 0,
+        "paragraphs_converted": 0,
+        "total_variables": 6,
+        "variables_converted": 6,
+        "total_commands": 0,
+        "commands_supported": 0,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 1
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/PROGCOB16.cob",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "/project/repositorios/learning-COBOL/cob/PROGCOBSTRING.cob",
+      "java_files": [
+        "Progcobstring.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 64.08,
+      "metrics": {
+        "total_lines_cobol": 34,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 6,
+        "variables_converted": 6,
+        "total_commands": 0,
+        "commands_supported": 52,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "/project/repositorios/learning-COBOL/cob/PROGCOBCPF.cob",
+      "java_files": [
+        "Progcobcpf.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 60.085,
+      "metrics": {
+        "total_lines_cobol": 22,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 2,
+        "variables_converted": 2,
+        "total_commands": 0,
+        "commands_supported": 36,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "/project/repositorios/learning-COBOL/cob/INCLUINDOREGISTRO.cbl",
+      "java_files": [
+        "Incluindoregistros.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 102.472,
+      "metrics": {
+        "total_lines_cobol": 99,
+        "total_lines_java": 0,
+        "total_paragraphs": 2,
+        "paragraphs_converted": 2,
+        "total_variables": 19,
+        "variables_converted": 19,
+        "total_commands": 0,
+        "commands_supported": 14,
+        "commands_unsupported": 5,
+        "conversion_rate_percent": 73.68,
+        "todos_generated": 6
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/INCLUINDOREGISTRO.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MENU",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/INCLUINDOREGISTRO.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2000-PROCESSAR",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/INCLUINDOREGISTRO.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "3000-FINALIZAR",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/INCLUINDOREGISTRO.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "5000-INCLUIR",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/INCLUINDOREGISTRO.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT WRK-TECLA AT 1620",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/INCLUINDOREGISTRO.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "/project/repositorios/learning-COBOL/cob/PROGCOBINVESTIMENTOFINANCEIRO.cob",
+      "java_files": [
+        "Progcobinvestimentofinanceiro.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 63.333,
+      "metrics": {
+        "total_lines_cobol": 46,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 4,
+        "variables_converted": 4,
+        "total_commands": 0,
+        "commands_supported": 3,
+        "commands_unsupported": 1,
+        "conversion_rate_percent": 75.0,
+        "todos_generated": 2
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/PROGCOBINVESTIMENTOFINANCEIRO.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "0300-FINALIZAR",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/PROGCOBINVESTIMENTOFINANCEIRO.cob",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "/project/repositorios/learning-COBOL/cob/VALIDANDOESCOLHAMENU.cbl",
+      "java_files": [
+        "Validandoescolhamenu.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 110.333,
+      "metrics": {
+        "total_lines_cobol": 73,
+        "total_lines_java": 0,
+        "total_paragraphs": 2,
+        "paragraphs_converted": 2,
+        "total_variables": 18,
+        "variables_converted": 18,
+        "total_commands": 0,
+        "commands_supported": 2,
+        "commands_unsupported": 3,
+        "conversion_rate_percent": 40.0,
+        "todos_generated": 4
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/VALIDANDOESCOLHAMENU.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "3000-FINALIZAR",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/VALIDANDOESCOLHAMENU.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "5000-INCLUIR",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/VALIDANDOESCOLHAMENU.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT WRK-TECLA AT 1620",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/VALIDANDOESCOLHAMENU.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "/project/repositorios/learning-COBOL/cob/GERANDORELATORIO.cbl",
+      "java_files": [
+        "Gerandorelatorio.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 62.208,
+      "metrics": {
+        "total_lines_cobol": 200,
+        "total_lines_java": 0,
+        "total_paragraphs": 8,
+        "paragraphs_converted": 8,
+        "total_variables": 9,
+        "variables_converted": 9,
+        "total_commands": 0,
+        "commands_supported": 179,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "/project/repositorios/learning-COBOL/cob/INCLUSAODADOS.cbl",
+      "java_files": [
+        "Inclusaodados.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 93.837,
+      "metrics": {
+        "total_lines_cobol": 107,
+        "total_lines_java": 0,
+        "total_paragraphs": 2,
+        "paragraphs_converted": 2,
+        "total_variables": 28,
+        "variables_converted": 28,
+        "total_commands": 0,
+        "commands_supported": 16,
+        "commands_unsupported": 6,
+        "conversion_rate_percent": 72.73,
+        "todos_generated": 7
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/INCLUSAODADOS.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MENU",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/INCLUSAODADOS.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2000-PROCESSAR",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/INCLUSAODADOS.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "3000-FINALIZAR",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/INCLUSAODADOS.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "5000-INCLUIR",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/INCLUSAODADOS.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT TELA-REGISTRO",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/INCLUSAODADOS.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MENU",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/INCLUSAODADOS.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "/project/repositorios/learning-COBOL/cob/EXCLUINDOREGISTROS.cbl",
+      "java_files": [
+        "Excluindoregistros.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 145.937,
+      "metrics": {
+        "total_lines_cobol": 162,
+        "total_lines_java": 0,
+        "total_paragraphs": 6,
+        "paragraphs_converted": 6,
+        "total_variables": 9,
+        "variables_converted": 9,
+        "total_commands": 0,
+        "commands_supported": 172,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "/project/repositorios/learning-COBOL/cob/PROGCOBDESAFIODANTE.cbl",
+      "java_files": [
+        "Progcobdesafiodante.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 137.599,
+      "metrics": {
+        "total_lines_cobol": 109,
+        "total_lines_java": 0,
+        "total_paragraphs": 4,
+        "paragraphs_converted": 4,
+        "total_variables": 6,
+        "variables_converted": 6,
+        "total_commands": 0,
+        "commands_supported": 93,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "/project/repositorios/learning-COBOL/cob/ENCERRANDOMENU.cbl",
+      "java_files": [
+        "Encerrandomenu.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 245.045,
+      "metrics": {
+        "total_lines_cobol": 129,
+        "total_lines_java": 0,
+        "total_paragraphs": 3,
+        "paragraphs_converted": 3,
+        "total_variables": 34,
+        "variables_converted": 34,
+        "total_commands": 0,
+        "commands_supported": 17,
+        "commands_unsupported": 7,
+        "conversion_rate_percent": 70.83,
+        "todos_generated": 8
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/ENCERRANDOMENU.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "1100-MONTATELA",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/ENCERRANDOMENU.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MENU",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/ENCERRANDOMENU.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2000-PROCESSAR",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/ENCERRANDOMENU.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "3000-FINALIZAR",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/ENCERRANDOMENU.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "5000-INCLUIR",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/ENCERRANDOMENU.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT TELA-REGISTRO",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/ENCERRANDOMENU.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MOSTRA-ERRO",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/ENCERRANDOMENU.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "/project/repositorios/learning-COBOL/cob/GERANDORELATORIOS.cbl",
+      "java_files": [
+        "Gerandorelatorio.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 238.088,
+      "metrics": {
+        "total_lines_cobol": 200,
+        "total_lines_java": 0,
+        "total_paragraphs": 8,
+        "paragraphs_converted": 8,
+        "total_variables": 34,
+        "variables_converted": 34,
+        "total_commands": 0,
+        "commands_supported": 60,
+        "commands_unsupported": 24,
+        "conversion_rate_percent": 71.43,
+        "todos_generated": 25
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/GERANDORELATORIOS.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "1100-MONTATELA",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/GERANDORELATORIOS.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MENU",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/GERANDORELATORIOS.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2000-PROCESSAR",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/GERANDORELATORIOS.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "3000-FINALIZAR",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/GERANDORELATORIOS.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "5000-INCLUIR",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/GERANDORELATORIOS.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT TELA-REGISTRO",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/GERANDORELATORIOS.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MOSTRA-ERRO",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/GERANDORELATORIOS.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6000-CONSULTAR",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/GERANDORELATORIOS.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT CHAVE",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/GERANDORELATORIOS.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MOSTRA-ERRO",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/GERANDORELATORIOS.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "7000-ALTERAR",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/GERANDORELATORIOS.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT CHAVE",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/GERANDORELATORIOS.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT SS-DADOS REWRITE CLIENTES-REG",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/GERANDORELATORIOS.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MOSTRA-ERRO",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/GERANDORELATORIOS.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MOSTRA-ERRO",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/GERANDORELATORIOS.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MOSTRA-ERRO",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/GERANDORELATORIOS.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "8000-EXCLUIR",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/GERANDORELATORIOS.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT CHAVE",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/GERANDORELATORIOS.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MOSTRA-ERRO",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/GERANDORELATORIOS.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MOSTRA-ERRO END-DELETE",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/GERANDORELATORIOS.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "9000-RELATORIOTELA",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/GERANDORELATORIOS.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT CHAVE",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/GERANDORELATORIOS.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "START CLIENTES KEY EQUAL CLIENTES-FONE",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/GERANDORELATORIOS.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MOSTRA-ERRO",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/GERANDORELATORIOS.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA01.cob",
+      "java_files": [
+        "Relatorioemtela01.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 249.833,
+      "metrics": {
+        "total_lines_cobol": 199,
+        "total_lines_java": 0,
+        "total_paragraphs": 8,
+        "paragraphs_converted": 8,
+        "total_variables": 34,
+        "variables_converted": 34,
+        "total_commands": 0,
+        "commands_supported": 60,
+        "commands_unsupported": 23,
+        "conversion_rate_percent": 72.29,
+        "todos_generated": 24
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA01.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "1100-MONTATELA",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA01.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MENU",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA01.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2000-PROCESSAR",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA01.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "3000-FINALIZAR",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA01.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "5000-INCLUIR",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA01.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT TELA-REGISTRO",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA01.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MOSTRA-ERRO",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA01.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6000-CONSULTAR",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA01.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT CHAVE",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA01.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MOSTRA-ERRO",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA01.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "7000-ALTERAR",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA01.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT CHAVE",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA01.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT SS-DADOS REWRITE CLIENTES-REG",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA01.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MOSTRA-ERRO",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA01.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MOSTRA-ERRO",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA01.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MOSTRA-ERRO",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA01.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "8000-EXCLUIR",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA01.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT CHAVE",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA01.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MOSTRA-ERRO",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA01.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MOSTRA-ERRO END-DELETE",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA01.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "9000-RELATORIOTELA",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA01.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "START CLIENTES KEY EQUAL CLIENTES-FONE",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA01.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MOSTRA-ERRO",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA01.cob",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA02.cob",
+      "java_files": [
+        "Relatorioemtela02.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 328.169,
+      "metrics": {
+        "total_lines_cobol": 217,
+        "total_lines_java": 0,
+        "total_paragraphs": 8,
+        "paragraphs_converted": 8,
+        "total_variables": 36,
+        "variables_converted": 36,
+        "total_commands": 0,
+        "commands_supported": 72,
+        "commands_unsupported": 24,
+        "conversion_rate_percent": 75.0,
+        "todos_generated": 25
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA02.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "1100-MONTATELA",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA02.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MENU",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA02.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2000-PROCESSAR",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA02.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "3000-FINALIZAR",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA02.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "5000-INCLUIR",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA02.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT TELA-REGISTRO",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA02.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MOSTRA-ERRO",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA02.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6000-CONSULTAR",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA02.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT CHAVE",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA02.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MOSTRA-ERRO",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA02.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "7000-ALTERAR",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA02.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT CHAVE",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA02.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT SS-DADOS REWRITE CLIENTES-REG",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA02.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MOSTRA-ERRO",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA02.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MOSTRA-ERRO",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA02.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MOSTRA-ERRO",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA02.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "8000-EXCLUIR",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA02.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT CHAVE",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA02.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MOSTRA-ERRO",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA02.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MOSTRA-ERRO END-DELETE",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA02.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "9000-RELATORIOTELA",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA02.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "START CLIENTES KEY EQUAL CLIENTES-FONE",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA02.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MOSTRA-ERRO",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA02.cob",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MOSTRA-ERRO",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMTELA02.cob",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "/project/repositorios/learning-COBOL/cob/RELATORIOEMDISCO.cbl",
+      "java_files": [
+        "Relatorioemdisco.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 337.708,
+      "metrics": {
+        "total_lines_cobol": 258,
+        "total_lines_java": 0,
+        "total_paragraphs": 9,
+        "paragraphs_converted": 9,
+        "total_variables": 37,
+        "variables_converted": 37,
+        "total_commands": 0,
+        "commands_supported": 92,
+        "commands_unsupported": 27,
+        "conversion_rate_percent": 77.31,
+        "todos_generated": 28
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMDISCO.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "1100-MONTATELA",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMDISCO.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MENU",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMDISCO.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2000-PROCESSAR",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMDISCO.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "3000-FINALIZAR",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMDISCO.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "5000-INCLUIR",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMDISCO.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT TELA-REGISTRO",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMDISCO.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MOSTRA-ERRO",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMDISCO.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6000-CONSULTAR",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMDISCO.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT CHAVE",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMDISCO.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MOSTRA-ERRO",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMDISCO.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "7000-ALTERAR",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMDISCO.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT CHAVE",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMDISCO.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT SS-DADOS REWRITE CLIENTES-REG",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMDISCO.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MOSTRA-ERRO",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMDISCO.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MOSTRA-ERRO",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMDISCO.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MOSTRA-ERRO",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMDISCO.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "8000-EXCLUIR",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMDISCO.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT CHAVE",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMDISCO.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MOSTRA-ERRO",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMDISCO.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MOSTRA-ERRO END-DELETE",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMDISCO.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "9000-RELATORIOTELA",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMDISCO.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "START CLIENTES KEY EQUAL CLIENTES-FONE",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMDISCO.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MOSTRA-ERRO",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMDISCO.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MOSTRA-ERRO",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMDISCO.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "9100-RELATORIODISCO",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMDISCO.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "START CLIENTES KEY EQUAL CLIENTES-FONE",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMDISCO.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "ACCEPT MOSTRA-ERRO",
+          "command_type": "accept"
+        },
+        {
+          "file_path": "/project/repositorios/learning-COBOL/cob/RELATORIOEMDISCO.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    }
+  ],
+  "global_warnings": [],
+  "assumptions": [
+    "Variáveis PIC 9 são mapeadas para int/long baseado no tamanho",
+    "Variáveis PIC X são mapeadas para String",
+    "Variáveis com V (decimal) são mapeadas para BigDecimal",
+    "Parágrafos COBOL são convertidos para métodos públicos",
+    "WORKING-STORAGE são convertidos para campos privados da classe"
+  ],
+  "limitations": [
+    "EXEC SQL requer conversão manual para JDBC/JPA",
+    "EXEC CICS requer conversão manual para API REST",
+    "Copybooks não resolvidos geram stubs",
+    "Aritmética de ponto fixo pode ter diferenças de precisão"
+  ]
+}
